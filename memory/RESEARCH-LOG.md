@@ -9182,3 +9182,178 @@ Deployment: 53.9% — below 75% band. Acceptable if no 2:1-clearing candidates e
 - FTD detector: script ran but /tmp/ftd.json parse error — skipped.
 - Exposure coach: script ran but /tmp/exposure.json parse error — skipped.
 - Breadth: 79.2/100 Healthy | Sector: balanced score=47, late-cycle, divergence_flag=True | No divergence vs breadth (both rising, score 70/100)
+
+---
+
+## 2026-08-24 — Pre-market
+
+**Regime:** Neutral (source: rule_fallback, slots: 1, deployment: 75%) — ML stale 1808.1h (75 sessions; local_screener_v1 fallback). Regime flip from Friday's Bull → Neutral (rule_fallback changed threshold; not a macro event).
+**ML staleness:** age 1808h (stale_degrade; hard gate: slots 2→1). URGENT: refresh local PC — 75th consecutive stale session.
+**Breadth/Sector:** breadth=76.2/100 (Healthy) | sector=balanced score=48 phase=late | divergence_flag=True (cyclical/defensive internal disagreement)
+**Exposure:** ceiling=47% | rec=REDUCE_ONLY | bias=VALUE | conf=MEDIUM ← ADVISORY TENSION: current deployment 53.9% exceeds 47% ceiling. Not a hard gate; documented per strategy.
+**Pre-macro:** no cap active. Key events Wed (PCE) + Fed Chair Warsh speech this week.
+
+### Account
+- Equity: $101,509.98 | Cash: $46,833.79 | Buying power: $340,428.50
+- Daytrade count: 0/3 | Trades this week: 0/3
+- Open positions (3): KO 224 sh @ $87.42 avg (MV $20,610, +5.25% unrealized, today +1.0%) | MU 14 sh @ $936.29 avg (MV $13,076, −0.25% unrealized, today **−3.39%** from $966.78→$933.98) | UNP 68 sh @ $291.45 avg (MV $20,990, +5.91% unrealized, today +0.2%)
+- Deployment: $54,676 / $101,510 = **53.9%** (below 75-85% target; R:R floor preventing new entries)
+- Open orders: MU trailing-stop 15% GTC (stop $841.47, HWM $989.96 — well above current $933.98 ✓) | UNP stop $271.56 GTC ✓ | KO stop $81.30 GTC ✓
+- Stop tighten check: KO +15% = $100.53 (current $92.01 — not reached); MU +15% = $1,077.23 (current $933.98 — not reached, position below entry); UNP +15% = $335.17 (current $308.68 — not reached)
+
+### Macro Framework
+Neutral regime flip from Friday's Bull (rule_fallback threshold change, not a macro event). VIX 17.5 (↑ from 15.8-16.0 Friday; elevated caution post-weekend). SPX futures +0.4% premarket despite VIX rise — mixed signals. 30Y yield 5.28% (+3bp from 5.25% Friday). WTI crude $85.65 (−1.6%) on Iran sanctions dynamics (Washington "toughest-ever" sanctions campaign raising supply/demand uncertainty). Key event this week: **PCE Wednesday** and **Fed Chair Warsh speech** (Jackson Hole-style Fed symposium) — these are the primary binary risks. Today's calendar light: Chicago Fed National Activity Index 7:30 ET; no tier-1 data. Major catalyst last week: **Merck/Moderna mRNA personalized cancer vaccine Phase 3 positive results** in high-risk melanoma (combined with Keytruda) — drove Healthcare sector outperformance. Breadth 76.2/100 (Healthy; 8MA above 200MA, SPX+breadth aligned). Dominant theme: late-cycle rotation (Energy/Healthcare leading) + mRNA cancer breakthrough narrative lifting biotech. vs Friday Aug 21: 30Y +3bp (5.25→5.28%); WTI −1.6% (Iran sanctions vs demand fears); VIX +1.5pts; regime flip Neutral (not Bull); mRNA cancer vaccine still the live catalyst; ML staleness unchanged at ~1808h.
+
+> **Naming convention (B8):** SPY ETF ~$744; SPX index ~7,440. Used "SPX futures" above for index, never "SPY" for the index level.
+
+### Sector Picture
+- **Top 3 by 1mo momentum:** Healthcare XLV +9.53% (Trend) | Energy XLE +7.50% (Trend) | Materials XLB +5.35% (Choppy)
+- **Bottom 3:** Utilities XLU −6.88% (Bear) | Real Estate XLRE +0.16% (Choppy) | Industrials XLI +0.78% (Bear)
+- **ML Bear sectors (no new entries):** XLI, XLU
+- **ML Trend sectors:** XLV, XLE — aligned with momentum leaders ✓
+- **Note:** UNP is held in XLI (Bear). Existing hold; no new XLI entries per rule.
+- **Sector vs momentum agreement:** XLV Trend (ML) + +9.53% momentum (1mo) — strong alignment. XLE Trend + +7.50% — aligned. XLI Bear + bottom-3 momentum — aligned. No disagreement today.
+- **Community skill:** sector-analyst: balanced regime (score=48), late-cycle phase, divergence_flag=True (cyclical/defensive internal tension within the "balanced" reading).
+
+### Candidates
+
+**Screener:** source=local_screener_v1, ranked ~60 tickers, top 10 = [XBI(0.67,XLV), MU(0.66,XLK-held), MRK(0.59→0.78live,XLV), TMO(0.52,XLV), DHR(0.51,XLV), CRM(0.51,XLK), BAC(0.45,XLF), AMGN(0.42,XLV), ABBV(0.34,XLV), NOW(0.33,XLK)]
+
+Trade slots: 2 (ml_insights Neutral) − 1 (stale_degrade penalty) = **1 effective slot**.
+With 1 slot and XBI (#1, watchlist carry-forward +0.5 bonus) + MRK (#2 new): both researched below.
+
+---
+
+#### XBI (XLV, $165.73 ±0.0% vs prev close $165.94)
+
+**Setup:** 52w high $169.68, 52w low $88.60. Current $165.73 = −2.3% below 52w high. ATR(14)=$4.47 (2.71% of price); stop_pct_2_5x=6.74% → clamped to 7.0%. Watchlist planned entry: $155 (PULLBACK setup, added 2026-08-21).
+
+**Sources scanned (2):** 0 NewsAPI / 0 Finnhub (Finnhub upgrade-downgrade endpoint 403) / 0 EDGAR / 0 Reddit (http_403) / 0 Gemini (429). Primary: screener data + watchlist thesis.
+
+**Bull case (from carry-forward thesis):**
+- XLV Trend sector — highest 1mo sector momentum +9.53% [sector-momentum, yfinance, 2026-08-24]
+- mRNA cancer vaccine breakthrough (Moderna/Merck Phase 3 positive, Aug 21-22) lifting entire biotech/XBI sector [Finnhub 2026-08-22 — verified]
+- Strong screener score 0.67 (volume_surge=1.37 factor; 66th historical breadth percentile) [screener, 2026-08-24]
+
+**Bear case:**
+- 52w high resistance at $169.68 → limited upside at current price ($165.73); stop at $154.13 → R:R = $3.95/$11.60 = **0.34:1** — hard fail
+- No citeable analyst PT above $170 available (Gemini 429, no NewsAPI/Finnhub data)
+
+**Gate-history audit (B7):** Watchlist added 2026-08-21, planned PULLBACK entry $155. Today's current price $165.73 is **$10.73 above planned entry level**. Stock has NOT pulled back to $155. Chasing above planned level without new cited catalyst = **gate-creep block.** → DEMOTED (no chase entry today).
+
+**R:R math (B3):** At current $165.73 / stop $154.13 (−7%) / target $169.68 (52w high) → R:R = $3.95/$11.60 = **0.34:1** ← hard fail (min 2:1). No citeable target > $185 available.
+
+**Position-aware:** N/A (demoted before sizing)
+
+**Decision:** DEMOTED — gate-creep block (above $155 plan; stock not pulled back) AND independent R:R hard fail (0.34:1). Watchlist retained at $155 — 4 days remaining (added Aug 21; 1 trading day elapsed). If XBI pulls back to $155 and a cited catalyst/PT above $178 emerges, re-evaluate.
+
+---
+
+#### MRK (XLV, $152.55 / 52w high $154.49 hit today)
+
+**Setup:** 52w high $154.49 (today's intraday high — breaking out!), 52w low $77.58. Current $152.55 = −1.26% below day-high. ATR(14)=$4.40 (2.89% of price); stop_pct_2_5x=7.22% (unclamped). Stop: $141.54 (7.21% below last close $152.55). Earnings Oct 29 (66 days, no blackout). Sector XLV (Trend). Volume_surge=3.0 (maximum factor) — heavy volume on mRNA catalyst.
+
+**Sources scanned (4):** 0 NewsAPI / 8 Finnhub (insider Form 4 data verified) / 2 EDGAR (10-Q + Form 4) / 0 Reddit (http_403) / Google News 4 headlines.
+
+**Bull case:**
+- Merck/Moderna personalized mRNA cancer vaccine Phase 3 positive results in high-risk melanoma combined with Keytruda — "new cancer growth story" [Finnhub 2026-08-22 — verified; Yahoo Finance 2026-08-21]
+- **Goldman Sachs Maintains Buy, raises PT to $160** [Finnhub headline 2026-08-21 — verified headline; underlying note not accessed]
+- MRK among "52-week high" stocks for the week; Russell Investments Group Ltd purchased shares [MarketBeat Aug 24 — Google News unverified]
+- MRK was top S&P 500 gainer Aug 20 (MRNA, EL, MRK) [Trefis Aug 20 — Google News unverified]
+- Stock up ~96% from 52w low $77.58 — powerful momentum [yfinance — verified]
+
+**Bear case:**
+- Seeking Alpha: "Why Consolidation Looks Like The Next Move (Rating Downgrade)" Aug 19 [Google News — unverified] — sophisticated-seller signal
+- Insider sells: Guindo Chirfi −10,000 sh at $135 (Aug 13); DeLuca R.R. −11,699 sh at $131-132 (Aug 12); Zachary Jennifer complex sell/exercise at $133 (Aug 12) [Finnhub/EDGAR Form 4 — verified]. Insiders sold at $131-135 when stock was ~$14 below today's $152.55.
+- Antipodes Partners Ltd sold MRK shares (Aug 24) [MarketBeat — Google News unverified]
+- RBC Capital Markets: "Bull-Bear Debate" with no definitive thesis (Aug 21) [Finnhub — verified headline only]
+
+**Disconfirming evidence:** If PCE Wednesday prints hot (above 2.5% headline) → yield spike compresses Healthcare multiples → MRK reversal from 52w high. If Seeking Alpha downgrade thesis (consolidation) proves correct, stock fails to hold above $150 breakout level.
+
+**Catalysts ahead (next 14d):** Chicago Fed NFAI today (7:30 ET, minor). PCE print Wed Aug 26 (market-moving). Warsh Fed speech week (major risk). Earnings Oct 29 (outside 14d window).
+
+**Data check (B2):** Prior MRK mentions: Aug 13 research noted MRK in screener top-10 but not researched in depth (no slot). No prior MRK valuation data in RESEARCH-LOG. No contradiction — first full research pass on MRK today.
+
+**Critique:**
+
+**Strongest counter to the bull case:** Goldman's $160 PT — the highest-cited analyst target — implies only +4.9% upside from current $152.55. The 96% rally from $77.58 has compressed future return potential. The mRNA cancer vaccine breakthrough with Moderna is scientifically significant but monetization is years away; what the stock buys today is optionality on an unproven commercial pathway. A Seeking Alpha downgrade (Aug 19) and institutional selling (Antipodes, individual insiders at $131-135) suggest sophisticated sellers see limited near-term upside. The stock hitting its 52w high at $154.49 today could mark a "sell the news" moment similar to RTX's Aug 19 spike-and-reverse from its 52w high.
+
+**Weakly-sourced claims:** Goldman PT $160 — headline only (no direct access to research note). Seeking Alpha downgrade — headline only. Russell/Antipodes purchases/sales — MarketBeat via Google News (unverified). All tagged [Gemini grounded — unverified] where no Finnhub/EDGAR record exists.
+
+**Single most-likely invalidator (next 5 trading days):** PCE Wednesday Aug 26 prints above 2.5% headline → 30Y yield breaks 5.35% → Healthcare multiples compressed → MRK reverses below $148 from 52w high, invalidating breakout thesis.
+
+**Position-aware (if entered $20k):**
+- Sector exposure post-entry: XLV 19.7% (currently 0%; MU is XLK, not XLV)
+- 30d correlation with existing: max 0.34 (vs UNP) ✓ (well below 0.70 cap)
+- Sector cap: XLV 0/2 (entry would be 1/2) ✓
+- Shared-catalyst flag (B6): None — MRK (mRNA/Keytruda) does not share catalyst with KO (consumer staples), MU (HBM memory), or UNP (rail freight). Clean.
+
+**R:R math (B3 — hard fail):**
+- Entry $152.55 (PULLBACK, day-limit) OR $154.65 (BREAKOUT buy-stop)
+- Stop: $141.54 (−7.21% from $152.55 close; unclamped ATR 2.5×)
+- Target: Goldman Sachs PT $160 [Finnhub headline 2026-08-21 — verified headline]
+- R:R (pullback): ($160 − $152.55) / ($152.55 − $141.54) = $7.45 / $11.01 = **0.68:1 ← FAILS 2:1 floor**
+- R:R (breakout, entry $154.65): ($160 − $154.65) / ($154.65 − $143.43) = $5.35 / $11.22 = **0.48:1 ← FAILS 2:1 floor**
+- For 2:1 at pullback $152.55: target needed = $152.55 + 2×$11.01 = **$174.57** — no cited PT at this level
+- **Decision: DEMOTED — hard R:R floor not met with Goldman $160 target.** 
+- Data check: Goldman raised to $160 Aug 21 [Finnhub]; no prior MRK PT in log → no reconciliation needed.
+
+**Setup type:** Would be BREAKOUT (52w high $154.49 break). But demoted before setup assignment.
+
+**Entry plan:** DEMOTED — no entry. Watch for: (a) citeable analyst PT ≥ $175 following mRNA vaccine progress, OR (b) pullback to ~$138-140 (near stop level) improving stop economics significantly.
+
+**Gate-history audit (B7):** MRK first formally researched Aug 24. No prior gate/planned entry in RESEARCH-LOG. N/A — no gate-creep possible.
+
+**Decision:** DEMOTED — R:R 0.68:1 (Goldman $160 PT; hard floor 2:1 not met). Not added to watchlist — entry level needed ($138-140) too far from current $152.55 for realistic near-term pullback.
+
+---
+
+### Candidates Dropped (and why)
+- **XBI** — gate-creep block (current $165.73 vs watchlist plan $155; not pulled back) AND independent R:R hard fail (0.34:1). Watchlist retained at $155 with 4 days remaining.
+- **MRK** — R:R 0.68:1 with Goldman $160 PT (hard 2:1 floor requires $174.57 target; no such cited PT). Strong catalyst (mRNA vaccine) but Goldman target insufficient for ATR-based stop economics.
+- **TMO (XLV)** — demoted prior session (R:R 1.42:1 JPM $690 PT, same failure mode). No new catalyst since.
+- **DHR, AMGN, ABBV (XLV)** — XLV already at 2/2 sector cap would be reached if MRK entered; moot given MRK demoted. Not researched (slot budget).
+- **CRM (XLK)** — XLK Choppy sector; not researched (slot budget: 1 effective slot, both top candidates already analyzed).
+- **BAC (XLF)** — XLF Choppy; limited upside at 52w proximity; not researched.
+
+### Historical Analog
+
+**Analog:** August 2019 — SPX in Neutral-to-cautious regime, VIX ranging 14-22 (uncertainty without collapse), late-cycle rotation with Defensive/Healthcare outperforming cyclicals, 10Y yield inverted (briefly) at 1.5-1.9%. Healthcare (XLV) was the leading sector on defensive rotation. Regime equivalent: Neutral, no lock, sluggish deployment like today.
+
+**What followed:** 5d (week of Sep 1-6, 2019): SPX +1.8% as trade-war de-escalation headlines emerged. 10d: SPX +3.1% (tariff pause formalized). 20d: SPX +6.4% (FOMC rate cut Sep 18). Healthcare outperformed through the period while Energy/Materials lagged (opposite of today's Energy leadership — key divergence).
+
+**Why this time might differ:** Today's 30Y yield at 5.28% is approximately 330bp above Aug 2019's 10Y yield (2.0%), creating far greater multiple compression headwind for all equities. The "catalyst to watch" this week is Fed Chair Warsh's speech + PCE — not a trade truce or FOMC cut. Also, today's healthcare strength is driven by a specific mRNA catalyst (Moderna/Merck) rather than broad defensive rotation, making the move more brittle (if mRNA excitement fades, XLV leadership fades with it). The analog supports a patient hold posture (markets muddled through but recovered); it does NOT support aggressive new entries at current valuations.
+
+### Risk Factors (consolidated)
+1. **ML insights stale 1808h (75th session):** rule_fallback only; may miss real Bear shift or Bull confirmation. URGENT: refresh local PC.
+2. **PCE Wednesday + Warsh speech:** twin macro risk events this week. Hot PCE (>2.5%) → yield spike → multiple compression across Healthcare and Tech.
+3. **30Y at 5.28% (structural headwind):** Near 19-year high; growth multiples constrained.
+4. **MU down −3.39% today:** From $966.78 close to $933.98 — well above trailing stop $841.47 but shows tech/semiconductor weakness (NVDA/AMD sector drag). Monitor if close below $900 triggers stop review.
+5. **Deployment 53.9% (below 75% target for 4th+ week):** R:R floors blocking new entries — not a rule violation but opportunity cost accumulating if Neutral→Bull regime confirmed after PCE.
+6. **Exposure coach advisory tension:** REDUCE_ONLY ceiling 47% vs actual 53.9% — suggests trimming existing holdings, but advisory only. Will not act on this signal without strategy rule promotion.
+7. **Late-cycle divergence_flag:** Sector analyst community skill confirms late-cycle + internal cyclical/defensive tension. Historically late-cycle transitions can be sharp.
+8. **UNP in Bear sector (XLI):** Hold per existing position rules (profitable +5.91%). No new XLI entries. Monitor for XLI Bear signal intensifying.
+
+### Decision
+**HOLD — 0 new orders today.**
+- XBI: gate-creep block + R:R fail. Watchlist retained at $155 / 4 days remaining.
+- MRK: R:R 0.68:1 hard fail (Goldman $160 PT insufficient). Not added to watchlist.
+- Existing positions (KO/MU/UNP): HOLD. All stops armed and confirmed. No tighten thresholds reached.
+- No entries until a cited target ≥ $175 emerges for MRK, or XBI pulls back to $155.
+- Deployment remains 53.9%; acceptable given R:R discipline.
+
+### Quota & source usage (footer)
+- Gemini calls: 0 Flash-Lite + 0 Flash (429, 13th consecutive session) + 0 Pro = 0 usable
+- NewsAPI: 0 records (API returned [] for all queries)
+- Finnhub: ~8 records (MRK insider Form 4 + company news — verified); upgrade-downgrade endpoint 403
+- EDGAR: 2 records (MRK Form 4 filings) + EDGAR timeout on initial gather attempt
+- Reddit: http_403 egress blocked — not cited in any bullet
+- Google News: 10+ headlines (MRK, XBI macro) [all unverified]
+- WebSearch (Claude Agent): 5 macro data points [all unverified] — primary fallback
+- Screener: source=local_screener_v1, ranked ~60 tickers, top 10 = [XBI(0.67,XLV), MU(0.66,XLK-held), MRK(0.59→0.78live,XLV), TMO(0.52,XLV), DHR(0.51,XLV), CRM(0.51,XLK), BAC(0.45,XLF), AMGN(0.42,XLV), ABBV(0.34,XLV), NOW(0.33,XLK)]
+- Egress probe: edgar=ok, google_news=ok, reddit=http_403
+- ml_insights: status=stale_degrade, age=1808.1h. Hard gate: slots 2→1.
+- FTD detector: FMP_API_KEY not set — skipped silently.
+- Exposure coach: ceiling=47%, REDUCE_ONLY, VALUE bias, MEDIUM confidence (advisory tension with 53.9% deployment noted above).
+- Breadth: 76.2/100 Healthy | Sector: balanced score=48, late-cycle, divergence_flag=True
+

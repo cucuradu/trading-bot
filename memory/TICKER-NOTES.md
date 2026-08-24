@@ -254,15 +254,20 @@ Conventions:
 - Position-aware notes: (none yet)
 
 ## MRK (XLV)
-- Thesis (2026-06-08): Within 3.5% of 52w high ($125.14); 29-analyst Buy consensus (avg PT $129.74-136.50, ~7-13% upside) clears the credible-target bar at only R:R 1.86:1 — fails the 2.0 floor. Only the outlier-high $150 estimate (top of a $100-150 range) produces ≥2:1, which the B3 audit specifically flags as a cherry-picking error. Pipeline catalysts (Cidara/CD388, Winrevair Phase 2, ASCO intismeran autogene data) are real but already-priced; Keytruda patent-cliff overhang capped the stock at -3.19% as recently as 6/1. Best non-XLK/XLI diversification (corr -0.02 vs CAT) but math doesn't clear. Demoted. [Demoted: R:R 1.86:1 on consensus target. WebSearch/S&P Global Jun 8]
+- Thesis (2026-08-24): Hitting 52w high $154.49 today; stock +96% from 52w low $77.58. mRNA personalized cancer vaccine (Phase 3 positive with Moderna in high-risk melanoma + Keytruda, Aug 21-22) is the primary catalyst. Goldman Sachs Buy, PT raised to $160 [Finnhub headline Aug 21 — verified]. Demoted: R:R 0.68:1 (Goldman $160 target; 2:1 floor requires $174.57 target). XLV Trend sector (top momentum +9.53%). No entry until cited PT ≥$175 or pullback to ~$138-140.
 - Recent catalysts:
-  - 2026-06-08: 29-analyst Buy consensus avg PT $129.74 (S&P Global); pipeline: Cidara/CD388 acquisition, Winrevair Phase 2 CADENCE positive topline, ASCO 5-yr intismeran autogene + Keytruda melanoma data [WebSearch Jun 8]
-  - 2026-06-01: -3.19% single-session move — Keytruda biosimilar/patent-cliff overhang remains live even in a "Trend"-tagged sector [TradingKey Jun 1]
+  - 2026-08-24: MRK at 52w high $154.49 (today intraday high); Russell Investments purchased shares [MarketBeat Aug 24 — Google News unverified]. Goldman Sachs maintains Buy, raises PT $160 [Finnhub Aug 21 — headline verified].
+  - 2026-08-22: Merck/Moderna personalized mRNA cancer vaccine Phase 3 positive results in high-risk melanoma (combined with Keytruda) — "new cancer growth story" per Yahoo Finance [Finnhub Aug 22 — verified headline]
+  - 2026-08-21: MRK top S&P 500 gainer (with MRNA, EL) [Trefis Aug 20 — Google News]. Seeking Alpha downgrade "consolidation" Aug 19 [Google News — unverified].
+  - 2026-08-13: Insider sells: Guindo Chirfi −10,000 sh @$135 + DeLuca R.R. −11,699 sh @$131-132 [Finnhub/EDGAR Form 4 — verified]
+  <!-- archive: 2026-06-08: 29-analyst Buy consensus avg PT $129.74; pipeline: Cidara/CD388, Winrevair Phase 2 CADENCE, ASCO intismeran autogene data -->
+  <!-- archive: 2026-06-01: -3.19% single-session move — Keytruda biosimilar/patent-cliff overhang -->
 - Open thesis questions:
-  - Can MRK clear its own $125.14 52w high on the dated pipeline catalyst flow, or does the Keytruda-cliff overhang keep capping it below the consensus PT range?
-  - Is the $150 high-end analyst estimate ever a defensible 2:1 target, or does it stay an outlier vs. the $129-136 consensus the Street actually believes?
-- Trade history: (none yet)
-- Position-aware notes: XLV currently 0% exposure (fresh sector if entered); near-zero correlation with AMD/CAT (-0.02) — best factor diversification of any candidate screened to date.
+  - Needs cited PT ≥$175 for 2:1 R:R at current price (~$152). Goldman $160 insufficient.
+  - PCE Wednesday Aug 26 — hot print compresses Healthcare multiples; monitor for MRK pullback to $138-148 range.
+  - Insider sell activity at $131-135 (Aug 12-13) while stock is now $152.55 — insiders sold $14-20 below current. Sign of distribution or just normal option exercise?
+- Trade history: (none yet — demoted Jun 8 and Aug 24)
+- Position-aware notes: XLV 0% exposure (fresh sector); 30d corr 0.34 (UNP) ✓; sector cap 0/2 XLV.
 
 ## MS (XLF)
 - Thesis (2026-06-25): Demoted again (8th consecutive session) — R:R 0.56:1: entry/stop/target math now decisively failing, spot has run further past the static $230 ceiling that's anchored the (already weak) bull case for weeks. Only fresh catalyst is non-PT-moving: dividend raise + buyback reauthorization. No dated analyst PT raise above spot has surfaced. Recommend continuing to treat as de-prioritized in active rotation (carried weekly-review item, still unresolved). [Demoted: R:R 0.56:1, decisive fail (8th consecutive). market_data.py/analyst_data.py (yfinance, post TLS-proxy fix) + Finnhub, Jun 25]
