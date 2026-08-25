@@ -1136,3 +1136,29 @@ Placed: ABBV buy-stop 78 sh @ $262.00 (day TIF). Stop $243.66 (−7%). Target $3
 - Placed 09:38 ET (8 min post-open; guidance was 9:45 ET but order placed to capture morning momentum).
 - Limit $231.50 (vs current ask 231.07) ensures fill at or better.
 
+---
+
+## 2026-08-25 — Market-open execution
+
+**Market Regime:** Neutral (rule_fallback; ML stale 1832h; slots 2→1 due to stale_degrade). Equity: $101,528.61. Deployment: 53.8% (KO + MU + UNP). Breadth 79.2/100 (Healthy). VIX 15.85 (+4.76% from prior session).
+
+**Planned Order:** MRK PULLBACK limit $149.50 (1 new entry planned in RESEARCH-LOG).
+
+**Execution Summary:**
+
+- **SKIPPED 2026-08-25: MRK reason=gap_above_plan current=$153.99 planned=$149.50**
+  - Gap: $153.99 / $149.50 = 3.01% (exceeds 3.0% threshold)
+  - Setup: PULLBACK (buy-limit at planned entry); catalyst: mRNA cancer vaccine Phase 3 (intismeran autogene + Keytruda); MS $179 PT; R:R 2.71:1
+  - Stop (initial): $138.61 (−7.28% ATR-based); shares (planned): 135
+  - Watchlist: added for 3 days (re-evaluate on pullback to $149–151 range)
+  - Justification: stock gapped up 3.0% at open; pullback entry thesis less probable; prefer to wait for intraday pullback or re-evaluate tomorrow
+
+**Existing Holdings:**
+- KO: 224 sh @ $91.80 (avg $87.42, +$981 unrealized, +5.01%) | Stop: GTC $81.30 (Oct 30 exp) ✓
+- MU: 14 sh @ $937.06 (avg $936.29, +$11 unrealized, +0.08%) | Stop: GTC trailing 15% (Aug 20, armed) ✓
+- UNP: 68 sh @ $308.93 (avg $291.45, +$1,188 unrealized, +5.99%) | Stop: GTC $271.56 (Nov 3 exp) ✓
+
+**Protective-stop Coverage:** all 3 positions confirmed covered (stop_coverage.py check passed).
+
+**Decision:** HOLD — 0 new orders today. All stops armed and confirmed. Deployment 53.8% (below 75–85% target); acceptable given R:R discipline and ML slots constraint. MRK watchlist maintained for re-entry on pullback.
+
