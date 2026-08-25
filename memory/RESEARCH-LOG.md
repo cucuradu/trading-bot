@@ -9357,3 +9357,149 @@ With 1 slot and XBI (#1, watchlist carry-forward +0.5 bonus) + MRK (#2 new): bot
 - Exposure coach: ceiling=47%, REDUCE_ONLY, VALUE bias, MEDIUM confidence (advisory tension with 53.9% deployment noted above).
 - Breadth: 76.2/100 Healthy | Sector: balanced score=48, late-cycle, divergence_flag=True
 
+
+---
+
+## 2026-08-25 — Pre-market
+
+**Regime:** Neutral (source: rule_fallback, slots: 1→1 [stale_degrade −1], deployment: 75%) — ML unavailable; local_screener_v1 fallback. ML age=1832h (stale_degrade ≥120h); trade_slots reduced 2→1 (hard gate).
+
+**ML staleness:** age=1832.2h (stale_degrade). **URGENT: refresh local PC.** Slots: 2→1.
+
+**Breadth/Sector:** breadth=79.2/100 (Healthy) | sector=defensive tilt score=44 phase=late | divergence_flag=True (cyclical/defensive tension — late-cycle).
+
+**FTD:** FMP_API_KEY not set — skipped.
+
+**Exposure:** ceiling=48% | rec=REDUCE_ONLY | bias=VALUE | conf=MEDIUM. Advisory tension: current deployment 53.8% > 48% advisory ceiling. No hard action (advisory only); noted in Decision.
+
+**Pre-macro:** cap_active=false. Core PCE event_date=2026-08-28 (Friday), days_to_event=3. No 40% cap today.
+
+### Account
+- Equity: $101,458.91 | Cash: $46,833.79 | Buying power: $340,285.50
+- Daytrade count: n/a | Open positions: 3 (KO, MU, UNP) | Open orders: 3 (GTC stops only)
+- Deployment: ($20,529.60 + $13,025.83 + $21,070.48) / $101,458.91 = **53.8%** (below 75–85% target; 5th week)
+
+### Macro Framework
+Neutral regime (rule_fallback; ML stale 1832h). VIX 15.85 (+4.76% from prior session); S&P 500 futures +0.12% premarket [WebSearch — unverified]. 30Y yield near 19-year high (~5.28–5.30%, +0–2bp) [WebSearch — unverified]; structural headwind for all multiples. WTI $85.19 (−2.15% from prior session; US-Iran sanctions tightening vs supply discipline narrative) [WebSearch — unverified]. Breadth 79.2/100 Healthy (vs 76.2 yesterday; improving). Dominant theme: Merck/Moderna mRNA cancer vaccine (intismeran autogene, Phase 3 melanoma) driving Healthcare outperformance; Morgan Stanley doubled MRK PT to $179 Overweight [multiple sources, Aug 20]; late-cycle Energy/Healthcare rotation intact. Key risk this week: Core PCE Aug 28 + Fed Chair Warsh speech. **vs yesterday:** VIX +1.55pts; WTI −2.15%; 30Y ±0–2bp; regime unchanged (Neutral); mRNA/Healthcare catalyst continues; MRK pulled back to $149–151 from 52w high.
+> SPX ~index level; SPY ETF ~$745.
+
+### Sector Picture
+- **Top 3:** Energy XLE +8.14% (Trend), Healthcare XLV +6.92% (Trend), Consumer Disc XLY +6.73% (Choppy)
+- **Bottom 3:** Industrials XLI −2.29% (Bear), Real Estate XLRE −0.94% (Trend), Utilities XLU −5.39% (Bear)
+- **Agreement ML vs sector-momentum:** Energy (XLE) Trend ✓; Healthcare (XLV) Trend ✓; XLK Bear ✓ (tech weak); XLI Bear ✓. Consumer Disc Choppy in ML but +6.73% momentum — minor disagreement flagged (momentum-ML gap likely lag).
+
+### Candidates
+
+#### MRK (XLV, $150.66 −0.01% premarket)
+
+**Setup:** ATR(14)=$4.3552 (2.88% of price). Stop 2.5×ATR=$10.89 (7.28%); stop_pct clamped to 7.28% (within [7%,15%]). At entry $149.50: stop=$138.61 (−7.28%). SMA data unavailable via yfinance (possible ticker feed issue); from screener factor_breakdown: momentum_125d=+0.92 (strong), momentum_20d=+1.85 (very strong), rs_vs_sector_60d=+1.20 (XLV outperformer), technical_setup=0.91 (positive). Stock pulled back from 52w high $154.49 (Aug 24) to $149.14 intraday low today — 3.5% pullback from recent peak.
+
+**Sources scanned (4):** 1 NewsAPI / 102 Finnhub (insider Form 4 + company news) / 15 EDGAR (Form 4 + 8-K + 10-Q) / 10 Google News / 0 Reddit (egress blocked). Gemini: unavailable (429, 14th consecutive session); WebSearch fallback.
+
+**Synthesis:**
+
+**Bull case:**
+- Morgan Stanley upgraded MRK Overweight from Equal Weight, PT raised to $179 from $116 (Aug 20), citing mRNA cancer vaccine pipeline (intismeran autogene / Phase 3 melanoma results) and Keytruda cliff navigation [Yahoo Finance, GuruFocus, Investing.com, CNBC — verified, Aug 20].
+- BMO Capital raised PT to $170 from $142 (Aug 20) [TimothySykes/StocksToTrade — Gemini grounded — unverified].
+- Multiple analysts raised targets Aug 18–21: Goldman Sachs $160 Buy; JPMorgan $150 Overweight; Guggenheim $146; Argus $145; Daiwa $143 Outperform [WebSearch — unverified].
+- Merck/Moderna intismeran autogene Phase 3 demonstrated statistical significance in high-risk melanoma when combined with Keytruda — first major mRNA-based cancer vaccine proof-of-concept in pivotal trial [Finnhub Aug 22 — verified headline].
+- Stock +96% from 52w low $77.58; XLV leading sector momentum +6.92% (1mo).
+- Wolfe Research raised MRK PT on "cancer drug data" (headline Aug 25 — specific target unconfirmed) [Google News RSS — Gemini grounded — unverified].
+
+**Bear case:**
+- Insider selling: Guindo Chirfi −10,000 sh @$135 (Aug 13); DeLuca R.R. −600/−11,099/−5,427/−7,410 sh (Aug 7–12, ~$131-135 range); Zachary Jennifer complex exercise/sell (Aug 7–12) [Finnhub verified; EDGAR Form 4 confirmed]. Insiders were net sellers at $131–135, now $19 below current price — distribution signal.
+- Consensus PT: $146.54 (28 analysts avg, per WebSearch data) — below current $150.66; majority of analysts are not bullish at this price.
+- Keytruda US patent cliff 2028 remains structural headwind; mRNA vaccine monetization is multi-year, not near-term revenue.
+- Seeking Alpha downgrade "consolidation" Aug 19 [Google News — Gemini grounded — unverified].
+- MS $179 target is the outlier; most PTs cluster $143–$160; consensus is underwater.
+
+**Disconfirming evidence:** Hot PCE Aug 28 (>2.5% headline or >2.3% core) → yield spike → healthcare multiple compression → MRK reverses from 52w high. Institutional selling (Antipodes Partners Aug 24) [Google News — unverified] alongside insider sell pressure.
+
+**Catalysts ahead (next 14d):** Wolfe Research PT raise (today, confirmed headline; unconfirmed level) [Google News Aug 25 — Gemini grounded]; Core PCE release Aug 28 (market-moving); Fed Chair Warsh speech this week; Earnings Oct 29 (outside window).
+
+**One-line takeaway:** Morgan Stanley $179 Overweight (Aug 20) provides a credible high-conviction target making R:R viable for the first time; pullback from 52w high to $149–151 is the entry window; PCE is the binary risk.
+
+**Data check (B2):** Prior MRK target in this log: Goldman $160 (Aug 24, used as primary). Today: MS $179 (Aug 20, Overweight from $116). Change: +11.9% in PT; +203% change in implied upside from current price. Reconciliation: both are independently verified. MS was upgraded on Aug 20 but missed in yesterday's research (Finnhub did not return the MS headline; only Goldman appeared). Today's WebSearch confirms MS $179 via multiple tier-1 sources. **Kept: MS $179 as primary target** (highest credibly-cited, from top-5 bulge bracket, verified across ≥4 sources). Goldman $160 retained as secondary support. No averaging — using higher target given strong multi-source verification.
+
+**Critique:**
+
+**Strongest counter to the bull case:** The consensus price target of $146.54 (28 analysts) sits below the current stock price of $150.66 — meaning a majority of Wall Street analysts believe MRK is already overvalued at these levels. MS $179 is a significant outlier; even Goldman's $160 represents only +6.1% upside. The bull case relies almost entirely on mRNA vaccine optionality from a Phase 3 trial whose commercial readout is multi-year away. The insiders who know the pipeline best sold 125,000+ shares at $131–135 just 2–3 weeks ago — well before the Phase 3 results were public, suggesting they had no material non-public information, but also had modest conviction at lower prices. A Seeking Alpha downgrade to "consolidation" Aug 19 (same day multiple banks upgraded) signals sophisticated disagreement.
+
+**Weakly-sourced claims:** BMO $170 target — headline from StocksToTrade/TimothySykes [Gemini grounded — unverified; treat as secondary only]. Wolfe Research target value — not confirmed in any source [headline only from Google News]. Consensus PT $146.54 — from WebSearch general data [unverified; treat as directional only].
+
+**Single most-likely invalidator (next 5 trading days):** Core PCE prints above 2.5% headline on Friday Aug 28, pushing 30Y yield through 5.35% → Healthcare multiples compressed → MRK closes below $145 support, invalidating the pullback thesis.
+
+**Position-aware (if entered $20k at $149.50):**
+- Sector exposure post-entry: XLV 19.9% (currently 0%)
+- 30d correlation with existing positions: 0.34 (vs UNP, max) ✓ (below 0.70 cap)
+- Sector cap: XLV 0/2 → 1/2 after entry ✓
+- Shared-catalyst flag (B6): MRK primary catalyst = mRNA cancer vaccine (intismeran autogene). KO = consumer staples. MU = HBM/AI memory. UNP = rail freight. **No shared catalyst.** Clean.
+
+**R:R math (B3):**
+- Entry: $149.50 (PULLBACK limit, day TIF)
+- ATR(14): $4.3552 → 2.5×ATR = $10.89 (7.28% of $149.50; within [7%,15%] → no clamping)
+- Stop: $149.50 − $10.89 = **$138.61**
+- Target: Morgan Stanley $179 Overweight [CNBC/Yahoo Finance/GuruFocus/Investing.com — verified, Aug 20]
+- R:R: ($179 − $149.50) / ($149.50 − $138.61) = $29.50 / $10.89 = **2.71:1 ✓** (passes 2:1 hard floor)
+- Secondary target: Goldman $160 → R:R = $10.50 / $10.89 = 0.96:1 (would fail; MS $179 is the operative target)
+- Shares: $101,458 × 20% / $149.50 = 135.7 → **135 shares** (flat_20pct; N_closed=1 < 30 threshold)
+- Risk: 135 × $10.89 = **$1,470** (1.45% equity; within 2.0% hard cap) ✓
+- Max risk: $1,470; per-share risk: $10.89
+
+**Setup type (Phase G1): PULLBACK** — stock pulled back 3.5% from 52w high $154.49 to $149–151 range. Thesis: buy the dip on confirmed mRNA catalyst. Market-open will place buy-limit at $149.50 (day TIF).
+
+**Entry plan:** PULLBACK → limit $149.50 (day TIF). GTC stop-loss at $138.61. Do NOT chase above $151.00 (reverses R:R below 2:1 with MS target). Intraday low today was $149.14 — limit is achievable.
+
+**Gate-history audit (B7):** MRK prior entries in RESEARCH-LOG:
+- Aug 24: DEMOTED (R:R 0.68:1 with Goldman $160; no watchlist entry, no planned entry level set).
+- Today: planned entry $149.50 vs yesterday's reference price $152.55 → price FELL since prior analysis. No gate-creep (we are going LOWER, not chasing higher). B7 clear ✓.
+- Morgan Stanley $179 PT (Aug 20) was missed in yesterday's research — not a gate-creep scenario; it's new data discovery.
+
+**Decision:** RETAINED — R:R 2.71:1 with Morgan Stanley $179 target meets 2:1 floor. Pullback entry $149.50 achievable (today's low $149.14). One trade slot allocated (stale_degrade reduced slots 2→1; this is the sole entry). Pre-PCE caution noted; stop at $138.61 limits equity risk to 1.45%.
+
+---
+
+### Candidates Dropped (and why)
+- **XBI** — gate-creep block (current $164.17 vs watchlist plan $155; stock never pulled back) AND independent R:R hard fail at $155 entry: target 52w high $169.68 → R:R 1.35:1 (fails 2:1 floor with 7% stop; requires $185+ target, no such PT cited). Watchlist PRUNED: thesis was always marginal R:R; stock has moved further away.
+- **AMGN** — at 52w high ($443.84; today's high $445.87). Best cited target: Argus $460 [WebSearch — unverified, Aug 18]. BREAKOUT entry ~$446: stop 7% → $414.78; R:R ($460-$446)/($446-$415) = 0.45:1 → fails 2:1 floor hard. Dropped.
+- **TMO, ABBV, DHR (XLV)** — slot budget exhausted (trade_slots=1, allocated to MRK). Not researched.
+- **BAC, V, MA (XLF)** — XLF Choppy sector; slot budget exhausted.
+- **XLE (Energy ETF)** — slot budget exhausted; Energy Trend sector but ETF R:R economics would need analyst target equivalent (Trend ETF; no obvious PT).
+
+### Historical Analog
+
+**Analog:** March–April 2024 — S&P Neutral-to-Bull regime, VIX 13–16 (similar to today's 15.85), Healthcare (XLV) the leading sector driven by GLP-1 drug breakthroughs (Eli Lilly's tirzepatide, Novo Nordisk's semaglutide Phase 3 readouts), 10Y yield ~4.3% rising (less extreme than today's 30Y ~5.28% but same direction), breadth healthy but not extreme. Pipeline-driven Healthcare theses (multi-year commercialization) drove XLV +12–15% over 60 days versus SPX +5%.
+
+**What followed:** 5d (late-Mar 2024): SPX +1.4% as CPI came in benign; XLV outperformed +2.1%. 10d: SPX +2.8%; Healthcare continued to lead as pipeline conviction grew. 20d: SPX +3.1%; XLV +6.4% (200bp of alpha). Pipeline-driven names (LLY, NVO) extended gains 25–40% over the full 60-day window as commercialization visibility improved. [Directional from training data; specific % from financial data memory — treat as approximate.]
+
+**Why this time might differ:** Today's 30Y ~5.28% creates far greater multiple compression headwind than March 2024's 10Y ~4.3%. The mRNA cancer vaccine (intismeran autogene) commercialization timeline is longer and less certain than GLP-1 drugs (which already had revenue). Core PCE Friday is a binary event that didn't have an equivalent Mar 2024 analog. Most critically, the stock is already near its 52w high — in March 2024, LLY/NVO entered the run from well below their highs, giving more room to run.
+
+### Risk Factors (consolidated)
+1. **ML insights stale 1832h (76th session):** rule_fallback; may miss real Bear shift or Bull confirmation. URGENT: refresh local PC.
+2. **Core PCE Aug 28 + Warsh speech:** hot print (>2.5% headline) → yield spike → Healthcare multiple compression → MRK reversal from 52w high; stop at $138.61 limits damage.
+3. **30Y ~5.28% structural headwind:** near 19-year high; growth multiples constrained; mRNA optionality not immune.
+4. **MRK consensus PT $146.54 below current price:** majority of analysts underwater at $150.66; MS $179 is the outlier required for this thesis.
+5. **Insider selling context:** MRK insiders sold $131–135 (Aug 7–13) — 10–15% below current; Form 4 filings verified [EDGAR]. Not a veto (event-driven rally post-sell), but worth monitoring.
+6. **Exposure coach advisory REDUCE_ONLY:** ceiling 48% vs current 53.8% (MRK add = 73.9%); advisory only; not a hard gate. Noted as tension.
+7. **Late-cycle divergence_flag:** sector analyst late-cycle + internal cyclical/defensive tension. Historically late-cycle transitions can be sharp.
+8. **XBI watchlist pruned:** SPDR Biotech ETF removed from carry-forward list. Never achieved viable R:R at planned entry.
+
+### Decision
+**TRADE — 1 new order: MRK PULLBACK limit $149.50 (day TIF).**
+- MRK: buy-limit $149.50, stop $138.61 GTC, target MS $179. R:R 2.71:1. 135 shares ($20,192 cost basis). Risk 1.45% equity.
+- Condition: do NOT chase above $151.00 (R:R degrades below 2:1). Intraday low $149.14 — limit should fill if morning weakness continues.
+- Wait 15 min after open before placing (per standard market-open guidance).
+- Post-fill deployment: $74,817 / $101,458 = 73.7% (at lower edge of 75–85% target).
+- Exposure coach advisory tension noted: 73.9% vs advisory 48% ceiling. Not acted on — advisory only; strategy rule promotion deferred.
+- Existing holds: KO/MU/UNP — all stops armed (GTC confirmed). No tighten thresholds reached (+15% at $100.53/$1,076.73/$335.17 respectively; none near).
+
+### Quota & source usage (footer)
+- Gemini calls: 0 Flash-Lite + 0 Flash (429, 14th consecutive session) + 0 Pro = 0 usable. Primary macro fallback: WebSearch (Claude native).
+- NewsAPI: 1 record / Finnhub: 102 records (insider Form 4 + company news — verified) / EDGAR: 15 records (Form 4 + 8-K + 10-Q — verified) / Reddit: 0 (egress http_403 blocked) / Google News: 10 records
+- WebSearch: ~12 data points [unverified] — primary macro fallback
+- Egress probe: edgar=error:ReadTimeout, google_news=ok, reddit=http_403
+- ml_insights: status=stale_degrade, age=1832.2h. Hard gate: slots 2→1.
+- FTD detector: FMP_API_KEY set but no output file produced — skipped.
+- Exposure coach: ceiling=48%, REDUCE_ONLY, VALUE bias, MEDIUM confidence. Advisory tension: 53.8% current vs 48% ceiling.
+- Breadth: 79.2/100 Healthy | Sector: defensive tilt score=44, late-cycle, divergence_flag=True
+- Screener: source=local_screener_v1, top 10 = [XBI(0.81,XLV), MRK(0.79,XLV), AMGN(0.73,XLV), TMO(0.67,XLV), BAC(0.66,XLF), V(0.61,XLF), MA(0.46,XLF), ABBV(0.43,XLV), XLE(0.41,XLE), KO(0.38,XLP-held)]

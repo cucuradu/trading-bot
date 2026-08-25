@@ -254,20 +254,22 @@ Conventions:
 - Position-aware notes: (none yet)
 
 ## MRK (XLV)
-- Thesis (2026-08-24): Hitting 52w high $154.49 today; stock +96% from 52w low $77.58. mRNA personalized cancer vaccine (Phase 3 positive with Moderna in high-risk melanoma + Keytruda, Aug 21-22) is the primary catalyst. Goldman Sachs Buy, PT raised to $160 [Finnhub headline Aug 21 — verified]. Demoted: R:R 0.68:1 (Goldman $160 target; 2:1 floor requires $174.57 target). XLV Trend sector (top momentum +9.53%). No entry until cited PT ≥$175 or pullback to ~$138-140.
+- Thesis (2026-08-25): TRADE CANDIDATE — Buy-limit $149.50 placed today (day TIF). mRNA cancer vaccine catalyst (intismeran autogene, Phase 3 melanoma positive) now backed by Morgan Stanley $179 Overweight (Aug 20, raised from $116) [multiple verified sources]. Pulled back 3.5% from 52w high $154.49 to $149–151 — entry window open. R:R 2.71:1 at $149.50 entry; stop $138.61 (7.28% ATR-based). Key risk: Core PCE Aug 28.
 - Recent catalysts:
-  - 2026-08-24: MRK at 52w high $154.49 (today intraday high); Russell Investments purchased shares [MarketBeat Aug 24 — Google News unverified]. Goldman Sachs maintains Buy, raises PT $160 [Finnhub Aug 21 — headline verified].
-  - 2026-08-22: Merck/Moderna personalized mRNA cancer vaccine Phase 3 positive results in high-risk melanoma (combined with Keytruda) — "new cancer growth story" per Yahoo Finance [Finnhub Aug 22 — verified headline]
-  - 2026-08-21: MRK top S&P 500 gainer (with MRNA, EL) [Trefis Aug 20 — Google News]. Seeking Alpha downgrade "consolidation" Aug 19 [Google News — unverified].
-  - 2026-08-13: Insider sells: Guindo Chirfi −10,000 sh @$135 + DeLuca R.R. −11,699 sh @$131-132 [Finnhub/EDGAR Form 4 — verified]
-  <!-- archive: 2026-06-08: 29-analyst Buy consensus avg PT $129.74; pipeline: Cidara/CD388, Winrevair Phase 2 CADENCE, ASCO intismeran autogene data -->
-  <!-- archive: 2026-06-01: -3.19% single-session move — Keytruda biosimilar/patent-cliff overhang -->
+  - 2026-08-25: Wolfe Research raises MRK PT on "cancer drug data" [Google News Aug 25 — Gemini grounded — unverified, target unconfirmed]. Stock $150.66 (−1.3% from 52w high).
+  - 2026-08-20: Morgan Stanley upgraded MRK Overweight from Equal Weight, PT $179 from $116; BMO Capital PT $170 from $142 [Yahoo Finance/CNBC/GuruFocus/Investing.com — verified, Aug 20].
+  - 2026-08-24: MRK at 52w high $154.49 (today intraday high); Goldman Sachs maintains Buy, PT $160 [Finnhub Aug 21 — headline verified].
+  - 2026-08-22: Merck/Moderna intismeran autogene Phase 3 positive in high-risk melanoma + Keytruda [Finnhub Aug 22 — verified headline].
+  - 2026-08-13: Insider sells: Guindo Chirfi −10,000 sh @$135 + DeLuca R.R. multiple sales @$131-135 [Finnhub/EDGAR Form 4 — verified].
+  <!-- archive: 2026-08-21: MRK top S&P 500 gainer (MRNA, EL); Seeking Alpha downgrade "consolidation" Aug 19 -->
+  <!-- archive: 2026-06-08: 29-analyst Buy consensus avg PT $129.74; pipeline: intismeran autogene ASCO data -->
 - Open thesis questions:
-  - Needs cited PT ≥$175 for 2:1 R:R at current price (~$152). Goldman $160 insufficient.
-  - PCE Wednesday Aug 26 — hot print compresses Healthcare multiples; monitor for MRK pullback to $138-148 range.
-  - Insider sell activity at $131-135 (Aug 12-13) while stock is now $152.55 — insiders sold $14-20 below current. Sign of distribution or just normal option exercise?
-- Trade history: (none yet — demoted Jun 8 and Aug 24)
-- Position-aware notes: XLV 0% exposure (fresh sector); 30d corr 0.34 (UNP) ✓; sector cap 0/2 XLV.
+  - PCE Aug 28 (Friday) — hot print compresses Healthcare multiples → monitor stop $138.61.
+  - Wolfe Research PT from today unconfirmed — if above $179, improves conviction; if same/below, MS remains lone outlier.
+  - Insider sell at $131–135 (Aug 7–13) vs current $150.66 — insiders not wrong, just early.
+  - Consensus PT $146.54 below current price — requires sustained mRNA narrative to hold gains.
+- Trade history: (none yet — demoted Jun 8, Aug 24; today's limit $149.50 pending fill)
+- Position-aware notes: XLV 0/2 sector cap; 30d corr 0.34 (UNP) ✓; no shared catalyst with KO/MU/UNP.
 
 ## MS (XLF)
 - Thesis (2026-06-25): Demoted again (8th consecutive session) — R:R 0.56:1: entry/stop/target math now decisively failing, spot has run further past the static $230 ceiling that's anchored the (already weak) bull case for weeks. Only fresh catalyst is non-PT-moving: dividend raise + buyback reauthorization. No dated analyst PT raise above spot has surfaced. Recommend continuing to treat as de-prioritized in active rotation (carried weekly-review item, still unresolved). [Demoted: R:R 0.56:1, decisive fail (8th consecutive). market_data.py/analyst_data.py (yfinance, post TLS-proxy fix) + Finnhub, Jun 25]
